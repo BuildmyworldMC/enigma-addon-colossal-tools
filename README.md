@@ -4,6 +4,6 @@
 
 Version supportée :
 
-- 1.20.5 - 1.20.6
+- 1.21.0 - 1.21.1
 
 D'autres versions sont supportées disponible sur : https://buildmyworld.fr/resources
